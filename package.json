@@ -1,0 +1,28 @@
+{
+  "name": "@agenticlabs/hyperevm-rpc-starter",
+  "version": "1.0.0",
+  "private": false,
+  "type": "module",
+  "description": "Production TypeScript (viem) + Foundry starter kit for HyperEVM (Chain 999): bigBlockGasPrice, chunked eth_getLogs, Multicall3 batching, and dedicated RPC benchmarking powered by JENSEN RPC (jensen.meme/rpc).",
+  "keywords": [
+    "hyperevm",
+    "hyperliquid",
+    "chain-999",
+    "rpc",
+    "viem",
+    "foundry",
+    "jensen",
+    "eth_getLogs",
+    "bigBlockGasPrice"
+  ],
+  "homepage": "https://jensen.meme/rpc",
+  "license": "MIT",
+  "scripts": {
+    "benchmark": "node --experimental-strip-types src/benchmark.ts",
+    "gas": "node --experimental-strip-types src/big-block-gas.ts",
+    "logs": "node --experimental-strip-types src/chunked-logs.ts"
+  },
+  "dependencies": {
+    "viem": "^2.21.0"
+  }
+}
