@@ -1,0 +1,9 @@
+[profile.default]
+src = "src"
+out = "out"
+libs = ["lib"]
+evm_version = "cancun"
+
+[rpc_endpoints]
+hyperevm = "${HYPEREVM_RPC_URL}"
+hyperevm_public = "https://rpc.hyperliquid.xyz/evm"
